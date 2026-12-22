@@ -214,7 +214,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1887969965315444, guid: 1656aec7f2b3ffe45a91801f58b00253, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4740640696147648, guid: 1656aec7f2b3ffe45a91801f58b00253, type: 3}
       propertyPath: m_LocalScale.x
@@ -889,7 +889,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerContoller
   PlayerSpeed: 1000
-  hasPowerUp: 0
+  hasPowerup: 0
   powerIndicator: {fileID: 287168470}
 --- !u!1001 &4341707013230543362
 PrefabInstance:
@@ -899,17 +899,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1700315112701686465, guid: cd0276364630ed44bac2fa25e368b5ea, type: 3}
-      propertyPath: m_IsTrigger
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5103179097080829267, guid: cd0276364630ed44bac2fa25e368b5ea, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5103179097080829267, guid: cd0276364630ed44bac2fa25e368b5ea, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.08
       objectReference: {fileID: 0}
     - target: {fileID: 5103179097080829267, guid: cd0276364630ed44bac2fa25e368b5ea, type: 3}
       propertyPath: m_LocalPosition.z
@@ -945,7 +941,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9167370422072911546, guid: cd0276364630ed44bac2fa25e368b5ea, type: 3}
       propertyPath: m_Name
-      value: Powerup
+      value: PowerUp
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
